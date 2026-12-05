@@ -1,20 +1,4 @@
 {
   "version": 1,
-  "apps": [
-    {
-      "id": "test-redelo-image",
-      "active": true,
-      "link": "https://play.google.com/store/apps/details?id=com.delfrx.redelosms",
-      "title": { "fr": "Redelo SMS" },
-      "image": { "fr": "promo/redelo-promo.png" }
-    },
-    {
-      "id": "test-redelo-gif",
-      "active": true,
-      "link": "https://play.google.com/store/apps/details?id=com.delfrx.redelosms",
-      "title": { "fr": "Redelo SMS" },
-      "image": { "fr": "promo/redelo-promo.gif" }
-    }
-  ]
+  "apps": []
 }
-
